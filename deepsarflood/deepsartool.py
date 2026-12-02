@@ -7,13 +7,13 @@ import numpy as np
 import os
 from joblib import Parallel, delayed
 import glob
-import model_resnet_50
-import model_max_vision_transformer
+from deepsarflood import model_resnet_50
+from deepsarflood import model_max_vision_transformer
 from tqdm import tqdm
 import itertools
 import ssl
 import gc   
-import model_swin_transformer
+from deepsarflood import model_swin_transformer
 import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
 from mpl_toolkits.axes_grid1 import make_axes_locatable
